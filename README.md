@@ -1,5 +1,5 @@
 
-# 👋 Hi! I'm a Food Science & Technology Professional
+# 👋 Hi! I'm a Food Scientist & Data Scientist for Food Industry 
 
 I'm passionate about innovation, product development, Data Science and leveraging technology to solve business challenges.
 
