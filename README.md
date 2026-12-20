@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**adrianestebanrodriguez/adrianestebanrodriguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi! I'm a Food Science & Technology Professional
 
-Here are some ideas to get you started:
+I'm passionate about innovation, product development, Data Science and leveraging technology to solve business challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My expertise includes food product development and formulation, process optimization, cost analysis, quality management, and business innovation.
+
+I'm currently exploring and developing solutions that integrate **Data Science, Data Analytics, Artificial Intelligence, and Automation** to turn data into actionable insights, smarter decisions, and business opportunities.
+
+## 🔍 Areas of Interest
+
+- 🧪 Food Science & Technology
+- 📊 Data Science & Business Analytics
+- 🤖 Artificial Intelligence & Automation
+- ⚙️ Process Optimization & Operational Efficiency
+- 💡 Product Innovation & Development
+- 📈 Business Intelligence & Strategy
+
+## 🚀 My Mission
+
+To bridge the gap between science, data, and technology by building practical solutions that drive innovation, improve business performance, and create sustainable value.
+
+---
+
+**Food Scientist | Aspiring Data Scientist | Business Innovation & Technology**
+
